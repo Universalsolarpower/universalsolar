@@ -1,4 +1,5 @@
 import React from 'react';
+import Image from 'next/image';
 import { FaSolarPanel, FaWrench, FaChartLine, FaCompass } from 'react-icons/fa';
 
 const services = [
@@ -6,28 +7,28 @@ const services = [
     title: 'Engineering, Procurement & Construction',
     short: 'EPC Solutions',
     description: 'End-to-end project delivery covering engineering design, site surveys, procurement, equipment supply, erection and commissioning.',
-    image: 'service-image-one',
+    image: '/project1.jpeg',
     icon: <FaSolarPanel size={25} />,
   },
   {
     title: 'Operation & Maintenance',
     short: 'O&M Services',
     description: 'Performance monitoring, inverter checks, preventive and corrective maintenance, thermographic inspections and safety reviews.',
-    image: 'service-image-two',
+    image: '/project2.jpeg',
     icon: <FaWrench size={25} />,
   },
   {
     title: 'Re-engineering & Re-development',
     short: 'System Optimization',
     description: 'System assessments, refurbishment, design updates and replacement planning to improve existing solar installations.',
-    image: 'service-image-three',
+    image: '/project3.jpeg',
     icon: <FaChartLine size={25} />,
   },
   {
     title: 'Consulting & Solar Asset Management',
     short: 'Project Advisory',
     description: 'Consulting and solar asset management support for customers planning, operating or improving renewable energy projects.',
-    image: 'service-image-four',
+    image: '/project4.jpeg',
     icon: <FaCompass size={25} />,
   },
 ];
@@ -48,7 +49,9 @@ export default function Service() {
           {services.map((service) => (
             <div className="col-md-6 col-lg-3" key={service.short}>
               <article className="service-card service-card-visual h-100">
-                <div className={`service-card-photo ${service.image}`} role="img" aria-label={service.short} />
+                <div className="service-card-photo">
+                  <Image src={service.image} alt="Solar installation project photography" fill sizes="(max-width: 768px) 100vw, 25vw" />
+                </div>
                 <div className="service-card-body">
                   <span className="service-card-icon">{service.icon}</span>
                   <span className="service-card-label">{service.short}</span>
@@ -66,11 +69,9 @@ export default function Service() {
         .services-home-section .section-title { margin-left:0; max-width:790px; font-size:clamp(2rem,3.8vw,2.8rem); }
         .services-all-link { color:#123b57; font-weight:800; text-decoration:none; border-bottom:1px solid #f4bd39; padding-bottom:6px; }
         .service-card-visual { padding:0; overflow:hidden; text-align:left; margin:0; border-radius:24px; }
-        .service-card-photo { height:185px; background-image:url('/solar-services-sprite.webp'); background-size:200% 200%; background-repeat:no-repeat; }
-        .service-image-one { background-position:0 0; }
-        .service-image-two { background-position:100% 100%; }
-        .service-image-three { background-position:100% 0; }
-        .service-image-four { background-position:0 100%; }
+        .service-card-photo { height:185px; position:relative; overflow:hidden; background:#dce9e7; }
+        .service-card-photo :global(img) { object-fit:cover; transition:transform .5s ease; }
+        .service-card-visual:hover .service-card-photo :global(img) { transform:scale(1.05); }
         .service-card-body { padding:26px 23px 24px; position:relative; }
         .service-card-icon { width:46px; height:46px; border-radius:14px; display:grid; place-items:center; color:#123b57; background:#f4bd39; margin-top:-48px; margin-bottom:18px; position:relative; border:4px solid rgba(255,255,255,.94); }
         .service-card-label { color:#39856b; text-transform:uppercase; letter-spacing:.13em; font-size:.66rem; font-weight:800; }
