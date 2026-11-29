@@ -1,21 +1,23 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowUpRight, Mail, MapPin, Phone, Clock3 } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, Phone, Clock3, Linkedin } from 'lucide-react';
 
 const quickLinks = [
   ['Home', '/'],
   ['About us', '/about'],
   ['Services', '/service'],
   ['Projects', '/projects'],
+  ['Team', '/#team'],
   ['Contact', '/contact'],
 ];
 
 const serviceLinks = [
-  'Engineering, Procurement & Construction',
-  'Operation & Maintenance',
-  'Re-engineering & Re-development',
-  'Consulting & Solar Asset Management',
+  'Residential Solar',
+  'Commercial Solar',
+  'Industrial Rooftop Solar',
+  'O&M & Asset Management',
+  'EPC & Solar Consulting',
 ];
 
 export default function Footer() {
@@ -29,6 +31,7 @@ export default function Footer() {
               <span><strong>UNIVERSAL SOLAR</strong><small>POWER SOLUTIONS</small></span>
             </Link>
             <p>Solar project implementation, engineering and long-term support for homes, businesses and industries.</p>
+            <div className="footer-socials"><a href="https://in.linkedin.com/company/universal-solar-power-solutions" aria-label="Universal Solar Power Solutions on LinkedIn"><Linkedin size={17}/></a></div>
           </div>
           <div className="footer-link-column">
             <span className="footer-column-title">EXPLORE</span>
