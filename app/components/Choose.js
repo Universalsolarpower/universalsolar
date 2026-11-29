@@ -1,26 +1,28 @@
-'use client';
-
 import React from 'react';
-import { FaAward, FaDraftingCompass, FaTools, FaChartLine } from 'react-icons/fa';
+import { BadgeCheck, HardHat, Leaf, Settings2 } from 'lucide-react';
 
 const strengths = [
-  { icon: <FaDraftingCompass size={30} />, title: 'Project Implementation', text: 'Engineering, site planning, procurement, installation and commissioning in one connected project approach.' },
-  { icon: <FaAward size={30} />, title: 'Residential & Industrial Experience', text: 'A track record that includes nearly 1,200 residential installations and 30+ MW of industrial rooftop solar.' },
-  { icon: <FaTools size={30} />, title: 'Ongoing Operations & Maintenance', text: 'Performance monitoring, inspections and planned maintenance to support reliable system operation.' },
-  { icon: <FaChartLine size={30} />, title: 'Asset Management & Consulting', text: 'Practical guidance for solar project planning, refurbishment and long-term asset performance.' },
+  { icon: <HardHat size={22} />, title: 'Project implementation', text: 'Engineering, procurement, installation and commissioning in one connected approach.' },
+  { icon: <BadgeCheck size={22} />, title: 'Residential and industrial experience', text: 'Nearly 1,200 residential installations and 30+ MW of industrial rooftop solar.' },
+  { icon: <Settings2 size={22} />, title: 'Operations and maintenance', text: 'Monitoring, inspections and planned maintenance to support system performance.' },
+  { icon: <Leaf size={22} />, title: 'Long-term energy support', text: 'Consulting, system redevelopment and solar asset management capabilities.' },
 ];
 
 export default function Choose() {
   return (
-    <section id="why-choose" className="section">
+    <section id="why-choose" className="section choose-section premium-choose">
       <div className="container">
-        <span className="choose-kicker">THE UNIVERSAL APPROACH</span>
-        <h2 className="section-title">Project experience, practical engineering and ongoing care.</h2>
-        <div className="row g-4">
-          {strengths.map((item) => (
-            <div className="col-lg-3 col-md-6" key={item.title}>
-              <article className="feature-box h-100">
-                <div className="feature-icon">{item.icon}</div>
+        <div className="choose-heading">
+          <span className="section-kicker"><span></span> THE UNIVERSAL APPROACH</span>
+          <h2 className="section-title text-start">More than installation.<br/><em>A partner for the long run.</em></h2>
+          <p>Practical solar capabilities designed to support every stage of your project.</p>
+        </div>
+        <div className="row g-3">
+          {strengths.map((item, index) => (
+            <div className="col-md-6 col-xl-3" key={item.title}>
+              <article className="feature-box premium-feature-card">
+                <span className="feature-number">0{index + 1}</span>
+                <span className="feature-icon">{item.icon}</span>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
               </article>
@@ -28,12 +30,6 @@ export default function Choose() {
           ))}
         </div>
       </div>
-      <style jsx>{`
-        .choose-kicker { display:block; text-align:center; color:#39856b; font-size:.72rem; font-weight:800; letter-spacing:.17em; margin-bottom:12px; }
-        .feature-box { min-height:290px; padding:30px 24px; }
-        .feature-box h3 { font-size:1.1rem; font-weight:800; }
-        .feature-box p { margin-bottom:0; }
-      `}</style>
     </section>
   );
 }

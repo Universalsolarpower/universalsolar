@@ -1,39 +1,56 @@
-import React from "react";
+import React from 'react';
+import { ArrowDownRight, ArrowUpRight, BadgeCheck, Home, Factory, Sun } from 'lucide-react';
+
+const facts = [
+  { icon: <Sun size={22} />, value: 'Since 2020', label: 'Solar project experience' },
+  { icon: <Home size={22} />, value: 'Nearly 1,200', label: 'Residential installations' },
+  { icon: <Factory size={22} />, value: '30+ MW', label: 'Industrial rooftop solar' },
+  { icon: <BadgeCheck size={22} />, value: 'End-to-end', label: 'EPC, O&M and support' },
+];
 
 export default function Banner() {
   return (
-    <section id="home" className="hero-section">
-      <div className="container position-relative">
-        <div className="row">
-          <div className="col-lg-8 col-xl-7">
+    <section id="home" className="hero-section premium-hero">
+      <div className="hero-photo-glow" aria-hidden="true" />
+      <div className="container hero-container">
+        <div className="row align-items-center">
+          <div className="col-lg-7 col-xl-7">
             <div className="hero-content">
-              <span className="hero-eyebrow">CLEAN ENERGY. CONFIDENT FUTURE.</span>
-              <h1 className="hero-title">Powering a brighter future with the sun.</h1>
-              <p className="hero-subtitle">End-to-end solar project solutions for homes, businesses and industries — from engineering and installation to long-term operations and maintenance.</p>
+              <span className="hero-eyebrow"><span className="eyebrow-spark"></span> CLEAN ENERGY FOR A BRIGHTER TOMORROW</span>
+              <h1 className="hero-title">Power your world with <em>solar energy.</em></h1>
+              <p className="hero-subtitle">Reliable solar project solutions for homes, businesses and industries — from engineering and installation to long-term operations and maintenance.</p>
               <div className="hero-buttons">
-                <a href="#contact" className="btn-hero btn-primary-custom">Discuss your project <span aria-hidden="true">↗</span></a>
-                <a href="#services" className="btn-hero btn-secondary-custom">Explore our services</a>
+                <a href="#contact" className="btn-hero btn-primary-custom">Discuss your project <ArrowUpRight size={17} /></a>
+                <a href="#services" className="btn-hero btn-secondary-custom">Explore our services <ArrowDownRight size={16} /></a>
               </div>
-              <div className="hero-proof-row" aria-label="Company experience">
-                <div><strong>Since 2020</strong><span>Solar project specialists</span></div>
-                <div><strong>~1,200</strong><span>Residential installations</span></div>
-                <div><strong>30+ MW</strong><span>Industrial rooftop solar</span></div>
+              <div className="hero-assurance">
+                <span className="assurance-icon"><BadgeCheck size={17} /></span>
+                <span><strong>One trusted solar partner</strong><small>Engineering · Installation · Ongoing care</small></span>
               </div>
+            </div>
+          </div>
+          <div className="col-lg-5 d-none d-lg-block">
+            <div className="hero-side-note">
+              <div className="hero-side-orbit"><span></span><span></span><span></span></div>
+              <div className="hero-side-note-copy"><small>POWERING PROGRESS</small><strong>Cleaner energy.<br/>Smarter tomorrow.</strong></div>
+              <Sun size={23} className="hero-side-sun" />
             </div>
           </div>
         </div>
       </div>
-      <div className="floating-sun" aria-hidden="true">
-        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="60" cy="60" r="25" fill="#F4BD39" />
-          <g stroke="#F4BD39" strokeWidth="3" strokeLinecap="round">
-            <line x1="60" y1="15" x2="60" y2="25" /><line x1="60" y1="95" x2="60" y2="105" />
-            <line x1="105" y1="60" x2="95" y2="60" /><line x1="25" y1="60" x2="15" y2="60" />
-            <line x1="90.36" y1="29.64" x2="83.64" y2="36.36" /><line x1="36.36" y1="83.64" x2="29.64" y2="90.36" />
-            <line x1="90.36" y1="90.36" x2="83.64" y2="83.64" /><line x1="36.36" y1="36.36" x2="29.64" y2="29.64" />
-          </g>
-        </svg>
+      <div className="hero-facts-wrap">
+        <div className="container">
+          <div className="hero-facts">
+            {facts.map((fact) => (
+              <div className="hero-fact" key={fact.label}>
+                <span className="hero-fact-icon">{fact.icon}</span>
+                <span className="hero-fact-copy"><strong>{fact.value}</strong><small>{fact.label}</small></span>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
+      <a href="#about" className="hero-scroll-cue" aria-label="Scroll to About section"><span>SCROLL TO EXPLORE</span><ArrowDownRight size={15} /></a>
     </section>
   );
 }
