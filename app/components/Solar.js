@@ -12,7 +12,7 @@ const capabilities = [
   { icon: <ClipboardCheck size={21} />, title: 'Project implementation', text: 'Engineering, site surveys, procurement, equipment supply, erection and commissioning.' },
   { icon: <Sun size={21} />, title: 'Installation & commissioning', text: 'Residential and industrial solar project implementation across a range of system capacities.' },
   { icon: <Wrench size={21} />, title: 'Operations & maintenance', text: 'Performance monitoring, preventive and corrective maintenance, inspections and safety checks.' },
-  { icon: <ChartNoAxesCombined size={21} />, title: 'Consulting & asset management', text: 'Solar consulting, system assessment, re-development and solar asset management.' },
+  { icon: <TrendingUp size={21} />, title: 'Consulting & asset management', text: 'Solar consulting, system assessment, re-development and solar asset management.' },
 ];
 
 export default function Solar() {
