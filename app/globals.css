@@ -45,7 +45,7 @@ img { max-width: 100%; }
   min-height: 760px; height: min(92vh, 940px); padding: 150px 0 90px;
   display:flex; align-items:center; position:relative; overflow:hidden; color:white;
   background: linear-gradient(90deg, rgba(4,26,42,.86) 0%, rgba(7,42,58,.62) 48%, rgba(4,34,45,.15) 100%),
-    url('/solar-banner.jpg') center/cover no-repeat;
+    url('/solar-hero-premium.webp') center/cover no-repeat;
 }
 .hero-section::before { content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,27,41,.10), rgba(5,27,41,.44)); }
 .hero-section::after { content:''; position:absolute; width:460px; height:460px; right:-120px; bottom:-210px; border:1px solid rgba(255,255,255,.24); border-radius:50%; box-shadow:0 0 0 42px rgba(255,255,255,.035),0 0 0 84px rgba(255,255,255,.025); }
@@ -84,7 +84,7 @@ img { max-width: 100%; }
 .service-card p,.feature-box p { font-size:.96rem; line-height:1.8; }
 .feature-box { min-height:320px; height:auto; padding:34px 24px; margin:14px 0; text-align:center; }
 .feature-icon { border-radius:50%; background:linear-gradient(135deg,var(--solar-yellow),#efa84b); color:#17364a; }
-.projects-section { color:#fff; background:linear-gradient(110deg,rgba(6,32,49,.92),rgba(10,66,76,.78)),url('/solar-panel.jpg') center/cover no-repeat; }
+.projects-section { color:#fff; background:linear-gradient(115deg,#08263a 0%,#0f4556 58%,#1e655d 100%); }
 .projects-section .section-title { color:#fff; }
 .projects-section .section-title::after { background:var(--solar-yellow); }
 .project-card { overflow:hidden; margin:16px 0; color:#fff; background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.22); border-radius:26px; backdrop-filter:blur(18px); box-shadow:0 18px 50px rgba(0,0,0,.16); transition:transform .3s ease,background .3s ease; height:calc(100% - 32px); }
@@ -173,4 +173,23 @@ img { max-width: 100%; }
   .hero-eyebrow { font-size:.62rem; letter-spacing:.13em; }
   .contact-item { font-size:.9rem; }
   .contact-section .contact-info,.contact-section .contact-form { margin:10px 0; }
+}
+
+/* Verified brand facts, responsive hero proof points and project gallery */
+.hero-proof-row { display:flex; flex-wrap:wrap; gap:0; margin-top:38px; padding:18px 0 0; border-top:1px solid rgba(255,255,255,.22); max-width:740px; }
+.hero-proof-row > div { display:flex; flex-direction:column; padding:0 24px; border-right:1px solid rgba(255,255,255,.25); }
+.hero-proof-row > div:first-child { padding-left:0; }
+.hero-proof-row > div:last-child { border-right:0; }
+.hero-proof-row strong { color:#f4bd39; font:800 1.1rem 'Manrope',sans-serif; }
+.hero-proof-row span { color:rgba(255,255,255,.78); font-size:.75rem; margin-top:2px; }
+.projects-section .section-title { margin-left:0; }
+.feature-box { min-height:290px; padding:30px 24px; }
+.feature-box h3 { font-size:1.08rem; font-weight:800; }
+.service-card-visual { background:rgba(255,255,255,.78); border:1px solid rgba(255,255,255,.9); }
+@media(max-width:767px) {
+  .hero-proof-row { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 0; margin-top:28px; }
+  .hero-proof-row > div { padding:0 12px; border-right:0; }
+  .hero-proof-row > div:nth-child(odd) { padding-left:0; }
+  .hero-proof-row strong { font-size:1rem; }
+  .hero-proof-row span { font-size:.68rem; }
 }

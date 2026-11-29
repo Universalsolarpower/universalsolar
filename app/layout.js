@@ -8,24 +8,24 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata = {
-  title: "Universal Solar Power Solutions | Solar Energy & EPC Services",
-  description: "Universal Solar Power Solutions delivers residential, commercial and industrial solar installations, EPC, operation and maintenance, and renewable energy consulting in Chennai.",
-  keywords: "Universal Solar Power Solutions, solar energy Chennai, rooftop solar, solar EPC, solar installation, solar maintenance, renewable energy, commercial solar, industrial solar",
+  title: "Universal Solar Power Solutions | Solar EPC, O&M & Asset Management",
+  description: "Established in 2020, Universal Solar Power Solutions delivers solar project implementation, EPC, installation and commissioning, operation and maintenance, consulting and solar asset management in Chennai.",
+  keywords: "Universal Solar Power Solutions, solar energy Chennai, solar EPC, rooftop solar installation, industrial rooftop solar, residential solar, solar operation and maintenance, solar asset management",
   authors: [{ name: "Universal Solar Power Solutions", url: "https://universalsolar-omega.vercel.app/" }],
   openGraph: {
-    title: "Universal Solar Power Solutions | Powering a Brighter Future",
-    description: "Reliable solar solutions for homes, businesses and industries.",
+    title: "Universal Solar Power Solutions | Clean Energy, Confident Future",
+    description: "Solar project implementation and lifecycle services for residential and industrial requirements.",
     url: "https://universalsolar-omega.vercel.app/",
     siteName: "Universal Solar Power Solutions",
-    images: [{ url: "/solar-banner.jpg", width: 1200, height: 630, alt: "Solar panels powering a cleaner future" }],
+    images: [{ url: "/solar-hero-premium.webp", width: 1200, height: 630, alt: "Universal Solar Power Solutions rooftop solar image" }],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
     title: "Universal Solar Power Solutions",
-    description: "Reliable solar solutions for homes, businesses and industries.",
-    images: ["/solar-banner.jpg"],
+    description: "Solar project implementation, EPC, O&M and solar asset management.",
+    images: ["/solar-hero-premium.webp"],
   },
   metadataBase: new URL("https://universalsolar-omega.vercel.app/"),
 };
