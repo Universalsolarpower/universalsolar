@@ -1,3 +1,5 @@
+'use client';
+
 import React from "react";
 import { FaSolarPanel, FaBullseye, FaEye, FaDraftingCompass, FaTools, FaChartLine, FaCheckCircle } from "react-icons/fa";
 
