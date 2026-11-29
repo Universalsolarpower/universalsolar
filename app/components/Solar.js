@@ -1,5 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
+import { TeamSection } from './HomeJourney';
 import { ArrowUpRight, Eye, Target, Wrench, Sun, ClipboardCheck, TrendingUp } from 'lucide-react';
 
 const stats = [
@@ -64,6 +65,7 @@ export default function Solar() {
           <div className="row g-3">{capabilities.map((item, index) => <div className="col-md-6 col-xl-3" key={item.title}><article className="capability-card premium-capability-card"><span className="capability-number">0{index + 1}</span><span className="capability-icon">{item.icon}</span><h3>{item.title}</h3><p>{item.text}</p></article></div>)}</div>
         </div>
       </section>
+      <TeamSection />
     </main>
   );
 }

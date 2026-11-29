@@ -1,22 +1,26 @@
-import React from 'react'
-import Banner from './components/Banner'
-import About from './components/About'
-import Service from './components/Service'
-import Project from './components/Project'
-import Choose from './components/Choose'
-import Contact from './components/Contact'
-import Gallery from './components/Gallery'
+import React from 'react';
+import Banner from './components/Banner';
+import About from './components/About';
+import Service from './components/Service';
+import Project from './components/Project';
+import {
+  ProcessSection,
+  TeamSection,
+  TestimonialSection,
+  SolarCallToAction,
+} from './components/HomeJourney';
 
-export default function page() {
+export default function HomePage() {
   return (
-    <div>
+    <main className="home-reference-layout">
       <Banner />
       <About />
       <Service />
       <Project />
-      <Gallery />
-      <Choose />
-      <Contact />
-    </div>
-  )
+      <ProcessSection />
+      <TeamSection />
+      <TestimonialSection />
+      <SolarCallToAction />
+    </main>
+  );
 }
