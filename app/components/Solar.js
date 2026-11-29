@@ -1,5 +1,5 @@
 import React from "react";
-import { FaSolarPanel, FaBullseye, FaEye, FaUser, FaCheckCircle } from "react-icons/fa";
+import { FaSolarPanel, FaBullseye, FaEye, FaUser } from "react-icons/fa";
 
 const stats = [
   { number: "5000+", label: "Happy Customers" },
