@@ -45,7 +45,7 @@ img { max-width: 100%; }
   min-height: 760px; height: min(92vh, 940px); padding: 150px 0 90px;
   display:flex; align-items:center; position:relative; overflow:hidden; color:white;
   background: linear-gradient(90deg, rgba(4,26,42,.86) 0%, rgba(7,42,58,.62) 48%, rgba(4,34,45,.15) 100%),
-    url('/solar-banner.jpg') center/cover no-repeat;
+    url('/solar-hero-premium.webp') center/cover no-repeat;
 }
 .hero-section::before { content:''; position:absolute; inset:0; background:linear-gradient(180deg, rgba(5,27,41,.10), rgba(5,27,41,.44)); }
 .hero-section::after { content:''; position:absolute; width:460px; height:460px; right:-120px; bottom:-210px; border:1px solid rgba(255,255,255,.24); border-radius:50%; box-shadow:0 0 0 42px rgba(255,255,255,.035),0 0 0 84px rgba(255,255,255,.025); }
