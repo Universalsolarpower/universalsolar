@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { ArrowUpRight, Eye, Target, Wrench, Sun, ClipboardCheck, Activity, ChartNoAxesCombined } from 'lucide-react';
+import { ArrowUpRight, Eye, Target, Wrench, Sun, ClipboardCheck, TrendingUp } from 'lucide-react';
 
 const stats = [
   { number: '2020', label: 'Year established' },
