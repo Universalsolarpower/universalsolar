@@ -8,9 +8,10 @@ import { ArrowUpRight, Clock3, Mail, MapPin, Menu, Phone, X } from 'lucide-react
 
 const navItems = [
   { label: 'Home', href: '/' },
-  { label: 'About us', href: '/about' },
+  { label: 'About', href: '/about' },
   { label: 'Services', href: '/service' },
   { label: 'Projects', href: '/projects' },
+  { label: 'Team', href: '/#team' },
   { label: 'Contact', href: '/contact' },
 ];
 
@@ -77,7 +78,7 @@ export default function Navbar() {
 
         <div className="nav-actions">
           <a href="tel:+919750402731" className="nav-call-link"><Phone size={15} aria-hidden="true" /><span>+91 97504 02731</span></a>
-          <Link href="/contact" className="nav-quote-link">Get a quote <ArrowUpRight size={16} aria-hidden="true" /></Link>
+          <Link href="/contact" className="nav-quote-link">Get a free quote <ArrowUpRight size={16} aria-hidden="true" /></Link>
         </div>
 
         <button
