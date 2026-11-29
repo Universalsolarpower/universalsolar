@@ -152,3 +152,25 @@ img { max-width: 100%; }
   .floating-sun { width:48px; height:48px; right:6%; }
 }
 @media (prefers-reduced-motion: reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
+
+
+/* Brand details shared by every route */
+.hero-eyebrow { display:inline-flex; align-items:center; gap:10px; color:#f4bd39; font-size:.74rem; font-weight:800; letter-spacing:.19em; margin-bottom:22px; }
+.hero-eyebrow::before { content:''; width:28px; height:1px; background:#f4bd39; }
+.contact-item { display:flex; align-items:flex-start; gap:12px; color:var(--muted); }
+.contact-item i { min-width:18px; margin-top:5px; }
+.contact-section .section-title { margin-bottom:3rem; }
+.contact-section .contact-info h4,.contact-section .contact-form h4 { font-weight:800; color:var(--dark-blue); }
+.contact-section .contact-info,.contact-section .contact-form { min-height:100%; }
+.contact-section .map-container { overflow:hidden; border-radius:18px; border:1px solid var(--line); }
+.contact-section .map-container iframe { display:block; }
+.contact-section .alert { border:0; border-radius:14px; }
+.service-card ul li { text-align:left; font-size:.89rem; padding:5px 0; }
+.service-card h4 { font-weight:800; line-height:1.35; }
+.service-card .service-icon { width:72px; height:72px; border-radius:22px; }
+.page-header .fade-in { animation:fadeInUp .8s ease both; }
+@media(max-width:575px) {
+  .hero-eyebrow { font-size:.62rem; letter-spacing:.13em; }
+  .contact-item { font-size:.9rem; }
+  .contact-section .contact-info,.contact-section .contact-form { margin:10px 0; }
+}
