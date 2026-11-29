@@ -925,3 +925,11 @@ a { text-decoration:none; }
   .motion-pending,.motion-pending.is-visible { opacity:1!important; transform:none!important; transition:none!important; }
   .gallery-tile img,.service-card-photo img,.project-image img { transition:none!important; }
 }
+
+/* Final navigation layering and enquiry form preservation */
+.nav-shell { position:relative; z-index:2; }
+.mobile-nav-scrim { z-index:1!important; }
+.mobile-nav-panel { z-index:3!important; }
+.contact-newsletter { margin-top:18px; margin-bottom:0; color:#71828a; font-size:.75rem; }
+.contact-newsletter .form-check-input { border-color:rgba(9,40,61,.24); }
+.contact-newsletter .form-check-input:checked { background-color:#3d8a50; border-color:#3d8a50; }
