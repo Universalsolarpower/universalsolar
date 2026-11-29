@@ -1,7 +1,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowUpRight, Mail, MapPin, Phone, Clock3, Instagram, Linkedin, Youtube } from 'lucide-react';
+import { ArrowUpRight, Mail, MapPin, Phone, Clock3 } from 'lucide-react';
 
 const quickLinks = [
   ['Home', '/'],
@@ -29,11 +29,6 @@ export default function Footer() {
               <span><strong>UNIVERSAL SOLAR</strong><small>POWER SOLUTIONS</small></span>
             </Link>
             <p>Solar project implementation, engineering and long-term support for homes, businesses and industries.</p>
-            <div className="footer-socials">
-              <a href="https://www.linkedin.com/" aria-label="LinkedIn"><Linkedin size={17} /></a>
-              <a href="https://www.instagram.com/" aria-label="Instagram"><Instagram size={17} /></a>
-              <a href="https://www.youtube.com/" aria-label="YouTube"><Youtube size={17} /></a>
-            </div>
           </div>
           <div className="footer-link-column">
             <span className="footer-column-title">EXPLORE</span>
