@@ -8,7 +8,7 @@ const quickLinks = [
   ['About us', '/about'],
   ['Services', '/service'],
   ['Projects', '/projects'],
-  ['Team', '/#team'],
+  ['Team', '/about#team'],
   ['Contact', '/contact'],
 ];
 
