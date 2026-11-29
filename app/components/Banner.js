@@ -1,11 +1,24 @@
 import React from 'react';
-import { ArrowDownRight, ArrowUpRight, BadgeCheck, Home, Factory, Sun } from 'lucide-react';
+import {
+  ArrowDown, ArrowRight, ArrowUpRight, BadgeCheck, Factory,
+  Home, Leaf, ShieldCheck, Sun, Zap,
+} from 'lucide-react';
 
 const facts = [
-  { icon: <Sun size={22} />, value: 'Since 2020', label: 'Solar project experience' },
+  { icon: <CalendarDaysIcon />, value: 'Since 2020', label: 'Solar project experience' },
   { icon: <Home size={22} />, value: 'Nearly 1,200', label: 'Residential installations' },
   { icon: <Factory size={22} />, value: '30+ MW', label: 'Industrial rooftop solar' },
-  { icon: <BadgeCheck size={22} />, value: 'End-to-end', label: 'EPC, O&M and support' },
+  { icon: <BadgeCheck size={22} />, value: 'End-to-end', label: 'EPC, O&M and consulting' },
+];
+
+function CalendarDaysIcon() {
+  return <span className="hero-calendar-mark">20</span>;
+}
+
+const benefits = [
+  { icon: <Leaf size={17} />, title: 'Lower', detail: 'electricity bills' },
+  { icon: <Zap size={17} />, title: 'Clean &', detail: 'green energy' },
+  { icon: <ShieldCheck size={17} />, title: 'Trusted &', detail: 'reliable partner' },
 ];
 
 export default function Banner() {
@@ -17,15 +30,19 @@ export default function Banner() {
           <div className="col-lg-7 col-xl-7">
             <div className="hero-content">
               <span className="hero-eyebrow"><span className="eyebrow-spark"></span> CLEAN ENERGY FOR A BRIGHTER TOMORROW</span>
-              <h1 className="hero-title">Power your world with <em>solar energy.</em></h1>
-              <p className="hero-subtitle">Reliable solar project solutions for homes, businesses and industries — from engineering and installation to long-term operations and maintenance.</p>
+              <h1 className="hero-title">Power your world<br/>with <em>solar energy.</em></h1>
+              <p className="hero-subtitle">End-to-end solar solutions for homes, businesses and industries — with reliable, efficient and sustainable energy project delivery.</p>
               <div className="hero-buttons">
-                <a href="#contact" className="btn-hero btn-primary-custom">Discuss your project <ArrowUpRight size={17} /></a>
-                <a href="#services" className="btn-hero btn-secondary-custom">Explore our services <ArrowDownRight size={16} /></a>
+                <a href="/contact" className="btn-hero btn-primary-custom">Get a free consultation <ArrowRight size={17} /></a>
+                <a href="#services" className="btn-hero btn-secondary-custom">Our services <ArrowDown size={16} /></a>
               </div>
-              <div className="hero-assurance">
-                <span className="assurance-icon"><BadgeCheck size={17} /></span>
-                <span><strong>One trusted solar partner</strong><small>Engineering · Installation · Ongoing care</small></span>
+              <div className="hero-benefits">
+                {benefits.map((benefit) => (
+                  <div className="hero-benefit" key={benefit.detail}>
+                    <span className="hero-benefit-icon">{benefit.icon}</span>
+                    <span><strong>{benefit.title}</strong><small>{benefit.detail}</small></span>
+                  </div>
+                ))}
               </div>
             </div>
           </div>
@@ -50,7 +67,6 @@ export default function Banner() {
           </div>
         </div>
       </div>
-      <a href="#about" className="hero-scroll-cue" aria-label="Scroll to About section"><span>SCROLL TO EXPLORE</span><ArrowDownRight size={15} /></a>
     </section>
   );
 }
