@@ -27,6 +27,14 @@ const services = [
     description: 'Review and improve existing solar systems through assessment, upgrades and refurbishment.',
     points: ['System assessment and design', 'Testing and commissioning', 'Refurbishment of monitoring systems', 'Performance optimization and replacement planning'],
   },
+  {
+    icon: <Settings2 size={23}/>,
+    image: '/project6.jpeg',
+    category: 'ADVISE & MANAGE',
+    title: 'Consulting & Solar Asset Management',
+    description: 'Consulting and asset management support for customers planning, operating or improving renewable energy projects.',
+    points: ['Solar project consulting', 'System and asset assessment', 'Performance and operational reviews', 'Solar asset management support'],
+  },
 ];
 
 const process = [
@@ -50,7 +58,7 @@ export default function ServicePage() {
         <div className="container">
           <div className="row g-4">
             {services.map((service, index) => (
-              <div className="col-lg-4" key={service.title}>
+              <div className="col-lg-6 col-xl-3" key={service.title}>
                 <article className="service-detail-card">
                   <div className="service-detail-image"><Image src={service.image} alt={service.title} fill sizes="(max-width: 991px) 100vw, 33vw"/><span>0{index + 1}</span></div>
                   <div className="service-detail-content">
