@@ -5,6 +5,12 @@ import { usePathname } from 'next/navigation';
 
 const MOTION_TARGETS = [
   '.section-title',
+  '.about-value-card',
+  '.journey-step',
+  '.leadership-card',
+  '.client-voice-inner',
+  '.solar-cta-panel',
+  '.reference-project-tile',
   '.hero-fact',
   '.about-proof-item',
   '.premium-service-card',
