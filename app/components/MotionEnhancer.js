@@ -4,19 +4,22 @@ import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 
 const MOTION_TARGETS = [
-  '[data-motion]',
   '.section-title',
-  '.counter-box',
-  '.service-card-visual',
-  '.service-page-card',
-  '.feature-box',
-  '.project-photo-card',
-  '.portfolio-project-card',
-  '.stats-card',
-  '.glass-card',
-  '.contact-info',
-  '.contact-form',
-  '.team-card',
+  '.hero-fact',
+  '.about-proof-item',
+  '.premium-service-card',
+  '.premium-project-card',
+  '.gallery-tile',
+  '.premium-feature-card',
+  '.about-stat-card',
+  '.premium-capability-card',
+  '.service-detail-card',
+  '.process-step',
+  '.portfolio-page-card',
+  '.contact-banner',
+  '.premium-contact-info',
+  '.premium-contact-form',
+  '.contact-page-aside',
 ].join(',');
 
 export default function MotionEnhancer() {
@@ -41,10 +44,10 @@ export default function MotionEnhancer() {
             observer.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+      }, { threshold: 0.12, rootMargin: '0px 0px -32px 0px' });
 
       elements.forEach((element, index) => {
-        element.style.setProperty('--motion-delay', `${(index % 4) * 65}ms`);
+        element.style.setProperty('--motion-delay', `${(index % 4) * 55}ms`);
         element.classList.add('motion-pending');
         observer.observe(element);
       });
