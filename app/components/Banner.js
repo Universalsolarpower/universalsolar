@@ -1,19 +1,15 @@
 import React from 'react';
 import {
-  ArrowDown, ArrowRight, ArrowUpRight, BadgeCheck, Factory,
+  ArrowDown, ArrowRight, BadgeCheck, CalendarDays, Factory,
   Home, Leaf, ShieldCheck, Sun, Zap,
 } from 'lucide-react';
 
 const facts = [
-  { icon: <CalendarDaysIcon />, value: 'Since 2020', label: 'Solar project experience' },
+  { icon: <CalendarDays size={22} />, value: 'Since 2020', label: 'Solar project experience' },
   { icon: <Home size={22} />, value: 'Nearly 1,200', label: 'Residential installations' },
   { icon: <Factory size={22} />, value: '30+ MW', label: 'Industrial rooftop solar' },
   { icon: <BadgeCheck size={22} />, value: 'End-to-end', label: 'EPC, O&M and consulting' },
 ];
-
-function CalendarDaysIcon() {
-  return <span className="hero-calendar-mark">20</span>;
-}
 
 const benefits = [
   { icon: <Leaf size={17} />, title: 'Lower', detail: 'electricity bills' },
