@@ -44,7 +44,7 @@ export default function Navbar() {
     };
   }, [menuOpen]);
 
-  const isActive = (href) => { const path = href.split('#')[0]; return path === '/' ? pathname === '/' : pathname === path || pathname.startsWith(`${path}/`); };
+  const isActive = (href) => { if (href.includes('#team')) return false; const path = href.split('#')[0]; return path === '/' ? pathname === '/' : pathname === path || pathname.startsWith(`${path}/`); };
 
   return (
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
