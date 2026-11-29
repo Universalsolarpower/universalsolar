@@ -1259,3 +1259,80 @@ a { text-decoration:none; }
   .hero-section.premium-hero::after,.hero-content,.hero-side-orbit,.leader-monogram { animation:none!important; }
   .reference-project-tile img,.reference-service-card,.service-card-photo img { transition:none!important; }
 }
+
+
+/* Final layout polish: section spacing and interactive behavior */
+.home-reference-layout { overflow:hidden; }
+.site-header { width:100%; }
+.nav-mobile-toggle { box-shadow:0 7px 18px rgba(9,40,61,.08); }
+.nav-quote-link { color:#fff; }
+.nav-quote-link:hover { color:#fff; background:#075f38; }
+.hero-side-note { display:none!important; }
+.hero-container { max-width:1280px; }
+.hero-benefit-icon { transition:transform .25s ease,background .25s ease; }
+.hero-benefit:hover .hero-benefit-icon { transform:translateY(-3px) rotate(-7deg); background:rgba(190,232,60,.18); }
+.hero-fact { transition:background .25s ease,transform .25s ease; }
+.hero-fact:hover { background:#f6fbef; }
+.about-value-card { transition:transform .28s ease; }
+.about-value-card:hover { transform:translateY(-3px); }
+.about-value-icon { transition:transform .28s ease,box-shadow .28s ease; }
+.about-value-card:hover .about-value-icon { transform:scale(1.06); box-shadow:0 8px 16px rgba(120,184,75,.16); }
+.reference-services .service-card-photo { background:#dce9e1; }
+.reference-service-card .service-card-body h3 { color:#10384d; }
+.reference-service-card .service-card-body p { color:#71818a; }
+.reference-projects .section-kicker { color:#317f43; }
+.reference-project-tile { isolation:isolate; }
+.reference-project-tile:hover { transform:translateY(-4px); box-shadow:0 19px 35px rgba(9,40,61,.15); }
+.journey-step { transition:transform .3s ease; }
+.journey-step:hover { transform:translateY(-5px); }
+.journey-step-marker { transition:box-shadow .3s ease,transform .3s ease; }
+.journey-step:hover .journey-step-marker { transform:scale(1.07); box-shadow:0 13px 26px rgba(91,152,45,.25); }
+.leadership-card { transition:transform .32s ease,box-shadow .32s ease; }
+.leadership-card:hover { transform:translateY(-7px); box-shadow:0 25px 50px rgba(9,40,61,.14); }
+.leader-monogram { transition:transform .35s ease,box-shadow .35s ease; }
+.leadership-card:hover .leader-monogram { transform:scale(1.06) rotate(-3deg); box-shadow:0 17px 34px rgba(0,0,0,.22); }
+.client-voice-section { position:relative; }
+.client-voice-section::after { content:''; position:absolute; width:300px; height:300px; right:-110px; top:-130px; border:1px solid rgba(255,255,255,.1); border-radius:50%; box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.018); pointer-events:none; }
+.client-voice-inner { position:relative; z-index:1; }
+.client-quote-stars svg { filter:drop-shadow(0 2px 4px rgba(245,202,71,.18)); }
+.solar-cta-section { padding:24px 0 0; }
+.solar-cta-panel { transition:transform .3s ease,box-shadow .3s ease; }
+.solar-cta-panel:hover { box-shadow:0 23px 55px rgba(9,40,61,.19); }
+.solar-cta-emblem { animation:leaf-pulse 4s ease-in-out infinite; }
+@keyframes leaf-pulse { 0%,100% { box-shadow:0 0 0 0 rgba(201,240,90,0); } 50% { box-shadow:0 0 0 9px rgba(201,240,90,.1); } }
+.footer { margin-top:0!important; }
+.footer-bottom { gap:16px; }
+@media (max-width: 980px) {
+  .nav-shell { display:flex; justify-content:space-between; }
+  .nav-desktop,.nav-actions { display:none!important; }
+  .nav-mobile-toggle { display:grid!important; }
+}
+@media (max-width: 767px) {
+  .hero-section.premium-hero { min-height:0; }
+  .hero-benefits { width:100%; }
+  .hero-facts-wrap { transform:translateY(0); }
+  .reference-about-stack { margin-bottom:12px; }
+  .about-values-grid { grid-template-columns:1fr 1fr; }
+  .about-value-card { align-items:flex-start; }
+  .about-value-card small { font-size:.59rem; }
+  .services-detail-note { overflow:hidden; }
+  .reference-project-layout { display:block; }
+  .reference-project-gallery { margin-top:10px; }
+  .journey-timeline { gap:21px 8px; }
+  .leadership-layout { display:block; }
+  .leadership-grid { margin-top:22px; }
+  .solar-cta-section { padding-top:17px; }
+  .solar-cta-panel { grid-template-columns:42px minmax(0,1fr); }
+  .client-voice-section::after { display:none; }
+}
+@media (max-width: 420px) {
+  .hero-benefits { justify-content:space-between; }
+  .hero-benefit { flex:1 1 30%; }
+  .hero-benefit-icon { width:25px; height:25px; flex-basis:25px; }
+  .about-values-grid { gap:7px; }
+  .about-value-card { border-right:0; }
+  .about-value-icon { width:31px; height:31px; flex-basis:31px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-benefit-icon,.hero-fact,.about-value-card,.about-value-icon,.journey-step,.journey-step-marker,.leadership-card,.leader-monogram,.solar-cta-panel,.solar-cta-emblem { animation:none!important; transition:none!important; transform:none!important; }
+}
