@@ -1,6 +1,6 @@
 import React from 'react';
 import Image from 'next/image';
-import { Facebook, Linkedin, Youtube, MapPin, Phone, Mail, Clock, ArrowRight, Zap } from 'lucide-react';
+import { Facebook, Linkedin, Youtube, MapPin, Phone, Clock, ArrowRight, Zap } from 'lucide-react';
 
 export default function Footer() {
   const quickLinks = [
