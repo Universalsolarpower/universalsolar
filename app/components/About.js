@@ -1,6 +1,13 @@
 import React from 'react'
 
 export default function About() {
+  const metrics = [
+    ['5+', 'Years of experience'],
+    ['Nearly 1,200', 'Residential projects'],
+    ['500+', 'Happy customers'],
+    ['30+ MW', 'Industrial rooftop solar'],
+  ];
+
   return (
     <section id="about" className="section about-section">
       <div className="container">
@@ -13,7 +20,7 @@ export default function About() {
             <p className="mb-0">From rooftop systems to large-scale installations, we bring practical expertise and a customer-first mindset to every solar project.</p>
           </div>
         </div>
-        <div className="row align-items-center">
+        <div className="row align-items-center g-4">
           <div className="col-lg-6">
             <div className="about-visual">
               <div className="about-visual-label"><span className="sun-dot"></span> CLEAN ENERGY, BUILT TO LAST</div>
@@ -22,15 +29,15 @@ export default function About() {
           </div>
           <div className="col-lg-6 ps-lg-5">
             <h3 className="mb-4">Your partner in the solar transition</h3>
-            <p className="mb-4">With over a decade of experience in the renewable energy sector, Universal Solar Power Solutions has been at the forefront of India&apos;s solar revolution. Based in Anakaputhur, Chennai, we specialize in delivering comprehensive solar solutions that help businesses and homeowners transition to clean, sustainable energy.</p>
-            <p className="mb-4">Our team of certified professionals is committed to providing high-quality solar installations, maintenance services, and energy consulting. We believe in making solar energy accessible and affordable for everyone, contributing to a greener future for generations to come.</p>
-            <p className="mb-0">From residential rooftop installations to large-scale commercial projects, we have the expertise and technology to meet your solar energy needs with precision and care.</p>
+            <p className="mb-4">Established in 2020 and based in Anakaputhur, Chennai, Universal Solar Power Solutions works across mechanical, electrical and renewable energy projects. Our services include installation and commissioning, operations and maintenance, consulting and solar asset management.</p>
+            <p className="mb-4">We have installed and commissioned nearly 1,200 residential solar projects of various capacities, along with more than 30 MW of rooftop solar power plants in industries.</p>
+            <p className="mb-0">Our team focuses on dependable installations, quality products and responsive support to help homes and businesses move towards cleaner energy.</p>
             <a href="/about" className="about-link mt-4">Discover our story <span>↗</span></a>
           </div>
         </div>
         <div className="row g-3 mt-5">
-          {[['5+','Years Experience'],['150+','Projects Completed'],['500+','Happy Customers'],['100+','MW+ Installed']].map(([number,label]) => (
-            <div className="col-6 col-lg-3" key={label}><div className="counter-box"><div className="counter-number">{number}</div><div className="counter-text">{label}</div></div></div>
+          {metrics.map(([number,label]) => (
+            <div className="col-6 col-lg-3" key={label}><div className="counter-box h-100"><div className="counter-number">{number}</div><div className="counter-text">{label}</div></div></div>
           ))}
         </div>
       </div>
