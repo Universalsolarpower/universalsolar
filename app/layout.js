@@ -3,6 +3,8 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
+import MobileDock from "./components/MobileDock";
+import MotionEnhancer from "./components/MotionEnhancer";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
@@ -48,6 +50,8 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
+        <MobileDock />
+        <MotionEnhancer />
       </body>
     </html>
   );
