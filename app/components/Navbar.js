@@ -11,7 +11,7 @@ const navItems = [
   { label: 'About', href: '/about' },
   { label: 'Services', href: '/service' },
   { label: 'Projects', href: '/projects' },
-  { label: 'Team', href: '/#team' },
+  { label: 'Team', href: '/about#team' },
   { label: 'Contact', href: '/contact' },
 ];
 
@@ -44,7 +44,7 @@ export default function Navbar() {
     };
   }, [menuOpen]);
 
-  const isActive = (href) => href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`);
+  const isActive = (href) => { const path = href.split('#')[0]; return path === '/' ? pathname === '/' : pathname === path || pathname.startsWith(`${path}/`); };
 
   return (
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
