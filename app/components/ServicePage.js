@@ -1,24 +1,25 @@
 import React from 'react';
-import { FaDraftingCompass, FaHammer, FaCogs, FaLaptop, FaTools, FaCheck, FaPhone, FaSolarPanel, FaChartLine } from 'react-icons/fa';
+import Image from 'next/image';
+import { FaDraftingCompass, FaHammer, FaCogs, FaLaptop, FaTools, FaCheck, FaPhone } from 'react-icons/fa';
 
 const serviceList = [
   {
     icon: <FaDraftingCompass size={30} />,
-    image: 'service-visual-epc',
+    image: '/project1.jpeg',
     title: 'Engineering, Procurement & Construction (EPC)',
     desc: 'Complete EPC solutions from design to commissioning for solar plants.',
     points: ['Engineering design & consulting services', 'Site survey', 'Material procurement', 'Supply of equipment', 'Civil planning & procurement', 'Erection', 'Commissioning'],
   },
   {
     icon: <FaLaptop size={30} />,
-    image: 'service-visual-om',
+    image: '/project2.jpeg',
     title: 'Operation & Maintenance (O&M)',
     desc: 'Supporting solar system performance and longevity through structured O&M services.',
     points: ['Performance monitoring', 'Remote monitoring', 'Inverter monitoring and data logging', 'Grid connection checks', 'Preventive & corrective maintenance', 'Thermographic inspections', 'Performance evaluation and safety checks'],
   },
   {
     icon: <FaTools size={30} />,
-    image: 'service-visual-reengineering',
+    image: '/project3.jpeg',
     title: 'Re-engineering & Re-development',
     desc: 'Review and improve existing solar systems through assessment, upgrades and refurbishment.',
     points: ['System assessment', 'Design and implementation', 'Testing & commissioning', 'Refurbishing monitoring and maintenance systems', 'Performance optimization', 'Replacement planning for materials and components'],
@@ -47,7 +48,7 @@ export default function ServicePage() {
           {serviceList.map((service) => (
             <div className="col-lg-4 col-md-6" key={service.title}>
               <article className="service-page-card h-100">
-                <div className={`service-page-photo ${service.image}`} role="img" aria-label={service.title} />
+                <div className="service-page-photo"><Image src={service.image} alt="Solar installation project photography" fill sizes="(max-width: 768px) 100vw, 33vw" /></div>
                 <div className="service-page-card-body">
                   <div className="service-page-icon">{service.icon}</div>
                   <h2>{service.title}</h2><p>{service.desc}</p>
@@ -68,10 +69,9 @@ export default function ServicePage() {
         .services-overline { color:#f4bd39; font-size:.72rem; font-weight:800; letter-spacing:.16em; }
         .services-overline-dark { color:#39856b; font-size:.72rem; font-weight:800; letter-spacing:.16em; }
         .service-page-card { overflow:hidden; background:rgba(255,255,255,.8); border:1px solid rgba(18,59,87,.08); border-radius:25px; box-shadow:0 16px 42px rgba(10,38,57,.08); }
-        .service-page-photo { height:205px; background-image:url('/solar-services-sprite.webp'); background-size:200% 200%; }
-        .service-visual-epc { background-position:0 0; }
-        .service-visual-om { background-position:0 100%; }
-        .service-visual-reengineering { background-position:100% 0; }
+        .service-page-photo { height:205px; position:relative; overflow:hidden; background:#dce9e7; }
+        .service-page-photo :global(img) { object-fit:cover; transition:transform .5s ease; }
+        .service-page-card:hover .service-page-photo :global(img) { transform:scale(1.05); }
         .service-page-card-body { padding:26px; }
         .service-page-icon,.process-icon { width:54px; height:54px; display:grid; place-items:center; color:#123b57; background:#f4bd39; border:4px solid white; border-radius:17px; margin-top:-52px; margin-bottom:17px; position:relative; font-size:1.2rem; }
         .service-page-card h2 { font-size:1.2rem; font-weight:800; }
