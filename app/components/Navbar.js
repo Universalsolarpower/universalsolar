@@ -101,7 +101,7 @@ export default function Navbar() {
         </div>
         <div className="mobile-nav-links">
           {navItems.map((item, index) => (
-            <Link key={item.href} href={item.href} tabIndex={menuOpen ? 0 : -1} className={`mobile-nav-link ${isActive(item.href) ? 'active' : ''}`} aria-current={isActive(item.href) ? 'page' : undefined}>
+            <Link key={item.href} href={item.href} tabIndex={menuOpen ? 0 : -1} onClick={() => setMenuOpen(false)} className={`mobile-nav-link ${isActive(item.href) ? 'active' : ''}`} aria-current={isActive(item.href) ? 'page' : undefined}>
               <span className="mobile-nav-index">0{index + 1}</span>
               <span>{item.label}</span>
               <ArrowUpRight size={17} aria-hidden="true" />
