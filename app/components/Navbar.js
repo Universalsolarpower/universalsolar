@@ -100,9 +100,8 @@ export default function Navbar() {
           <small>Clean energy. Confident future.</small>
         </div>
         <div className="mobile-nav-links">
-          {navItems.map((item, index) => (
+          {navItems.map((item) => (
             <Link key={item.href} href={item.href} tabIndex={menuOpen ? 0 : -1} onClick={() => setMenuOpen(false)} className={`mobile-nav-link ${isActive(item.href) ? 'active' : ''}`} aria-current={isActive(item.href) ? 'page' : undefined}>
-              <span className="mobile-nav-index">0{index + 1}</span>
               <span>{item.label}</span>
               <ArrowUpRight size={17} aria-hidden="true" />
             </Link>
