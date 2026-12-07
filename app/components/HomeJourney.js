@@ -1,7 +1,7 @@
 import React from 'react';
 import {
   ArrowRight, ArrowUpRight, BadgeCheck, CalendarDays, Compass,
-  Layers3, Leaf, Quote, Settings2, ShieldCheck, Star, Users, Wrench,
+  Layers3, Leaf, Users, Wrench,
 } from 'lucide-react';
 
 const journeySteps = [
@@ -93,23 +93,20 @@ export function TeamSection() {
   );
 }
 
-export function TestimonialSection() {
+export function ProjectCommitmentSection() {
   return (
-    <section className="client-voice-section" aria-label="Client feedback">
+    <section className="client-voice-section project-commitment-section" aria-label="Our project commitment">
       <div className="container client-voice-inner">
         <div className="client-voice-heading">
-          <span className="section-kicker section-kicker-light"><span /> CLIENT FEEDBACK</span>
-          <h2>What our clients say.</h2>
+          <span className="section-kicker section-kicker-light"><span /> OUR COMMITMENT</span>
+          <h2>Support beyond installation.</h2>
         </div>
-        <div className="client-quote-mark"><Quote size={30} /></div>
+        <div className="client-quote-mark"><Wrench size={25} /></div>
         <div className="client-quote-copy">
-          <p>“Excellent service and professional installation. Our electricity bills have reduced significantly after the solar installation.”</p>
+          <p>From engineering and commissioning to operation, maintenance and solar asset management, we support projects throughout their lifecycle.</p>
           <div className="client-quote-meta">
-            <span className="client-quote-author">Lakshmi Narayanan</span>
-            <span className="client-quote-location">Chennai</span>
-            <span className="client-quote-stars" aria-label="Five stars">
-              {[0,1,2,3,4].map((star) => <Star key={star} size={13} fill="currentColor" />)}
-            </span>
+            <span className="client-quote-author">Engineering & EPC</span>
+            <span className="client-quote-location">Installation · O&M · Asset management</span>
           </div>
         </div>
         <span className="client-quote-accent"><Leaf size={54} /></span>
