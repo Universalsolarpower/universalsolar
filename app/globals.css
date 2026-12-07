@@ -743,7 +743,7 @@ a { text-decoration:none; }
   .mobile-nav-heading span { color:#12394c; font:800 1.04rem 'Manrope',sans-serif; }
   .mobile-nav-heading small { margin-top:3px; color:#829097; font-size:.71rem; }
   .mobile-nav-links { display:grid; gap:4px; padding:12px 0; }
-  .mobile-nav-link { display:grid; grid-template-columns:31px 1fr 20px; align-items:center; min-height:49px; padding:0 11px; border-radius:13px; color:#1b4052; font-size:.9rem; font-weight:700; }
+  .mobile-nav-link { display:grid; grid-template-columns:minmax(0,1fr) 20px; align-items:center; min-height:49px; padding:0 11px; border-radius:13px; color:#1b4052; font-size:.9rem; font-weight:700; }
   .mobile-nav-link > svg { color:#93a3a9; }
   .mobile-nav-index { color:#91a0a5; font-size:.67rem; font-weight:800; }
   .mobile-nav-link.active { color:#287443; background:#edf6e5; }
