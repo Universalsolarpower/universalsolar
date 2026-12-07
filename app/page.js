@@ -6,7 +6,7 @@ import Project from './components/Project';
 import {
   ProcessSection,
   TeamSection,
-  TestimonialSection,
+  ProjectCommitmentSection,
   SolarCallToAction,
 } from './components/HomeJourney';
 
@@ -19,7 +19,7 @@ export default function HomePage() {
       <Project />
       <ProcessSection />
       <TeamSection />
-      <TestimonialSection />
+      <ProjectCommitmentSection />
       <SolarCallToAction />
     </main>
   );
